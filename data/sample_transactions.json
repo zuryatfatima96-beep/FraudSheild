@@ -1,0 +1,162 @@
+[
+  {
+    "transactionId": "T1001",
+    "userId": "U001",
+    "amount": 50,
+    "timestamp": "2026-12-01T09:00:00Z",
+    "location": "Lahore",
+    "channel": "MOBILE"
+  },
+  {
+    "transactionId": "T1002",
+    "userId": "U001",
+    "amount": 75,
+    "timestamp": "2026-12-01T12:00:00Z",
+    "location": "Lahore",
+    "channel": "MOBILE"
+  },
+  {
+    "transactionId": "T1003",
+    "userId": "U001",
+    "amount": 60,
+    "timestamp": "2026-12-01T15:00:00Z",
+    "location": "Lahore",
+    "channel": "MOBILE"
+  },
+  {
+    "transactionId": "T1004",
+    "userId": "U001",
+    "amount": 5000,
+    "timestamp": "2026-12-02T10:00:00Z",
+    "location": "Lahore",
+    "channel": "MOBILE"
+  },
+  {
+    "transactionId": "T2001",
+    "userId": "U002",
+    "amount": 100,
+    "timestamp": "2026-12-01T09:00:20Z",
+    "location": "Lahore",
+    "channel": "WEB"
+  },
+  {
+    "transactionId": "T2002",
+    "userId": "U002",
+    "amount": 100,
+    "timestamp": "2026-12-01T09:00:40Z",
+    "location": "Lahore",
+    "channel": "WEB"
+  },
+  {
+    "transactionId": "T2003",
+    "userId": "U002",
+    "amount": 100,
+    "timestamp": "2026-12-01T09:01:00Z",
+    "location": "Lahore",
+    "channel": "WEB"
+  },
+  {
+    "transactionId": "T2004",
+    "userId": "U002",
+    "amount": 100,
+    "timestamp": "2026-12-01T09:01:20Z",
+    "location": "Lahore",
+    "channel": "WEB"
+  },
+  {
+    "transactionId": "T2005",
+    "userId": "U002",
+    "amount": 100,
+    "timestamp": "2026-12-01T09:01:40Z",
+    "location": "Lahore",
+    "channel": "WEB"
+  },
+  {
+    "transactionId": "T2006",
+    "userId": "U002",
+    "amount": 100,
+    "timestamp": "2026-12-01T09:02:00Z",
+    "location": "Lahore",
+    "channel": "WEB"
+  },
+  {
+    "transactionId": "T3001",
+    "userId": "U003",
+    "amount": 40,
+    "timestamp": "2026-12-01T09:00:00Z",
+    "location": "Lahore",
+    "channel": "MOBILE"
+  },
+  {
+    "transactionId": "T3002",
+    "userId": "U003",
+    "amount": 55,
+    "timestamp": "2026-12-01T10:00:00Z",
+    "location": "Lahore",
+    "channel": "MOBILE"
+  },
+  {
+    "transactionId": "T3003",
+    "userId": "U003",
+    "amount": 45,
+    "timestamp": "2026-12-01T10:10:00Z",
+    "location": "London",
+    "channel": "MOBILE"
+  },
+  {
+    "transactionId": "T4001",
+    "userId": "U004",
+    "amount": 30,
+    "timestamp": "2026-12-01T09:00:00Z",
+    "location": "Karachi",
+    "channel": "WEB"
+  },
+  {
+    "transactionId": "T4002",
+    "userId": "U004",
+    "amount": 40,
+    "timestamp": "2026-12-01T11:00:00Z",
+    "location": "Karachi",
+    "channel": "WEB"
+  },
+  {
+    "transactionId": "T4003",
+    "userId": "U004",
+    "amount": 50,
+    "timestamp": "2026-12-01T13:00:00Z",
+    "location": "Karachi",
+    "channel": "WEB"
+  },
+  {
+    "transactionId": "T4004",
+    "userId": "U004",
+    "amount": 45,
+    "timestamp": "2026-12-01T15:00:00Z",
+    "location": "Karachi",
+    "channel": "ATM"
+  },
+  {
+    "transactionId": "T5001",
+    "userId": "U005",
+    "amount": 80,
+    "timestamp": "2026-12-01T09:00:00Z",
+    "location": "Islamabad",
+    "channel": "POS"
+  },
+  {
+    "transactionId": "T5002",
+    "userId": "U005",
+    "amount": 90,
+    "timestamp": "2026-12-01T10:00:00Z",
+    "location": "Islamabad",
+    "channel": "POS"
+  },
+  {
+    "transactionId": "T5003",
+    "userId": "U005",
+    "amount": 9500,
+    "timestamp": "2026-12-01T10:03:00Z",
+    "location": "Dubai",
+    "channel": "ONLINE"
+  }
+]
